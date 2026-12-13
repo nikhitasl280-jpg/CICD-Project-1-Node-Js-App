@@ -34,6 +34,16 @@ and also need some of the tools installed and account in some repositories(Docke
 AWS CLI
 
 Terraform
+---
+
+## Local Execution
+
+- Dependencies installed using `npm install`.
+- Application executed using `node app.js`.
+- Home page tested successfully.
+- Sharks page tested successfully.
+
+Last tested: 13 December 2026.
 
 Jenkins
 
